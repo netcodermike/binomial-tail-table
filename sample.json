@@ -1,0 +1,5 @@
+{
+  "trials": 4,
+  "probability": 0.5,
+  "atLeast": 3
+}

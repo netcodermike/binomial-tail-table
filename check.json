@@ -1,0 +1,10 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "tail": 0.3125,
+    "expected": 2
+  }
+}
